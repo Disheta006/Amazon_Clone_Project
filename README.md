@@ -21,17 +21,17 @@ foundation for future development into a fully functional e-commerce application
 ## :sparkles: Features (Highlighting Complexity) 
 The project successfully implements a complex, multi-level layout using foundational web 
 technologies: 
-- ● **Pixel-Perfect Header:** Meticulous recreation of the Amazon header, including the logo, 
+* **Pixel-Perfect Header:** Meticulous recreation of the Amazon header, including the logo, 
 location selector, global search bar (with category dropdown), language selector, 
 sign-in/account options, and cart icon. 
-- ● **Navigation Panel:** Implementation of the secondary navigation bar (.panel) with various 
+* **Navigation Panel:** Implementation of the secondary navigation bar (.panel) with various 
 category links (Today's Deals, Registry, Gift Cards, etc.). 
-- ● **Dynamic Product Grid:** Creation of the main content area (.shop-section) featuring 8 
+* **Dynamic Product Grid:** Creation of the main content area (.shop-section) featuring 8 
 identical product boxes (.box), each correctly positioned and styled using CSS Flexbox. 
-- ● **Full Footer Recreation:** The multi-panel footer is structured using multiple <ul> lists to 
+* **Full Footer Recreation:** The multi-panel footer is structured using multiple <ul> lists to 
 accurately mimic the "Get To Know Us," "Connect With Us," "Sell on Amazon," and "Let 
 Us Help You" sections, down to the final copyright bar. 
-- ● **Interactive Styling:** Used CSS :hover effects (specifically on the .border class) on 
+* **Interactive Styling:** Used CSS :hover effects (specifically on the .border class) on 
 navigation elements to provide visual feedback, mirroring the original site's interaction. 
 
 ## :hammer_and_wrench: Tech Implementation Highlights (The "How I Built It" Section) 
@@ -49,11 +49,11 @@ globally to ensure predictable styling that closely matches the source.
 
 ## :crystal_ball: Future Scope 
 This is currently a static replication. The next steps for development include: 
-- ● **Full Responsiveness:** Introduce media queries to adapt the layout, especially the 
+* **Full Responsiveness:** Introduce media queries to adapt the layout, especially the 
 navigation bar and product grid, for tablet and mobile devices. 
-- ● **JavaScript Interactivity:** Implement features like dynamic hero image carousels, a 
+* **JavaScript Interactivity:** Implement features like dynamic hero image carousels, a 
 functional search bar filter, and dynamic cart/basket counting using JavaScript. 
-- ● **Back-end Integration:** Convert the static site into a dynamic application using a 
+* **Back-end Integration:** Convert the static site into a dynamic application using a 
 framework like React and connect it to a database (e.g., Firebase) for user authentication 
 and product data management. 
 
@@ -61,17 +61,17 @@ and product data management.
 This project is built using standard HTML and CSS and requires no complex build tools or 
 dependencies. 
 What You Already Have: 
-- ● **index.html:** The core structure of the landing page. 
-- ● **style.css:** The custom stylesheet defining all presentation and layout. 
-- ● **Local Assets:** You will need to ensure you have the image files referenced in style.css 
+* **index.html:** The core structure of the landing page. 
+* **style.css:** The custom stylesheet defining all presentation and layout. 
+* **Local Assets:** You will need to ensure you have the image files referenced in style.css 
 and index.html (e.g., amazon_logo.png, hero_image.jpg, box1_image.jpg, etc.) in the 
 correct local path. 
 
 ## :handshake: Contact/Credit 
 This project was developed by: 
-- ● **Name:** Isheta Dhanavada 
-- ● **GitHub:** https://github.com/Disheta006
-- ● **LinkedIn:** Isheta Dhanavada
-*Credit*: This project is a visual replication of the Amazon website for educational and portfolio 
+* **Name:** Isheta Dhanavada 
+* **GitHub:** https://github.com/Disheta006
+* **LinkedIn:** Isheta Dhanavada
+- *Credit*: This project is a visual replication of the Amazon website for educational and portfolio 
 purposes only.
-*Thanks to*: Apna College(guidence purpose)
+- *Thanks to*: Apna College(guidence purpose)
