@@ -1,5 +1,4 @@
 # :shopping_cart: Amazon Clone (HTML & CSS Replication) 
-**Live Demo Link:** https://disheta006.github.io/AmazonCloneProject/
 
 ## :memo: Description 
 This project is a static front-end replication of the Amazon landing page, built purely with HTML 
