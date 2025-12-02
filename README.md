@@ -1,5 +1,8 @@
 # :shopping_cart: Amazon Clone (HTML & CSS Replication)
 
+## 📝 Live Demo Link:
+https://disheta-amazonclone.netlify.app/
+
 ## 📷 Screenshorts
 <img width="1919" height="1076" alt="Screenshot 2025-12-02 152737" src="https://github.com/user-attachments/assets/cded349b-4413-409f-a5bf-707534e67732" />
 
