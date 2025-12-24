@@ -1,6 +1,17 @@
-# :shopping_cart: Amazon Clone (HTML & CSS Replication) 
+# :shopping_cart: Amazon Clone (HTML & CSS Replication)
+
+## 📝 Live Demo Link:
+https://disheta-amazonclone.netlify.app/
+
+## 📷 Screenshorts
+<img width="1919" height="1076" alt="Screenshot 2025-12-02 152737" src="https://github.com/user-attachments/assets/cded349b-4413-409f-a5bf-707534e67732" />
+
+<img width="1919" height="1079" alt="Screenshot 2025-12-02 152810" src="https://github.com/user-attachments/assets/8ee8e8c2-8961-4004-99cc-ba0c6a77fdfe" />
+
+<img width="1919" height="590" alt="Screenshot 2025-12-02 152836" src="https://github.com/user-attachments/assets/b54a0971-34ee-43da-9183-26e8bc77d37d" />
 
 ## :memo: Description 
+
 This project is a static front-end replication of the Amazon landing page, built purely with HTML 
 and custom CSS. The goal was to meticulously replicate the original site's structure, layout, 
 typography, and visual styling (such as the navigation bar, panel, product boxes, and footer) to 
