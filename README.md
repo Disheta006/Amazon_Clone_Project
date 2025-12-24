@@ -4,7 +4,7 @@
 https://disheta-amazonclone.netlify.app/
 
 ## 📷 Screenshorts
-<img width="1919" height="1076" alt="Screenshot 2025-12-02 152737" src="https://github.com/user-attachments/assets/cded349b-4413-409f-a5bf-707534e67732" />
+<img width="1920" height="1080" alt="Screenshot 2025-12-24 153742" src="https://github.com/user-attachments/assets/183d52ea-29c1-44a0-89e7-0550a888d6c9" />
 
 <img width="1919" height="1079" alt="Screenshot 2025-12-02 152810" src="https://github.com/user-attachments/assets/8ee8e8c2-8961-4004-99cc-ba0c6a77fdfe" />
 
