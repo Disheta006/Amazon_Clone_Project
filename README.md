@@ -81,7 +81,5 @@ correct local path.
 This project was developed by: 
 * **Name:** Isheta Dhanavada 
 * **GitHub:** https://github.com/Disheta006
-* **LinkedIn:** Isheta Dhanavada
 - *Credit*: This project is a visual replication of the Amazon website for educational and portfolio 
 purposes only.
-- *Thanks to*: Apna College(guidence purpose)
